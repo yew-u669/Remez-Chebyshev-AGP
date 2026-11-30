@@ -1,0 +1,3 @@
+Yichi Zhang, Xu Zhao, Xinbo Li, Haozhe Wang, Min Feng, Ruyue Guo, Ximo Wang. This is the code and figures for the paper "Hybrid Remez–Chebyshev FFNN--VMC framework for adiabatic gauge potentials".
+Main_figures.ipynb displays all figures of the main paper; Supplement_figures.ipynb displays all figures of the Supplemental Material. Methods_and_codes.ipynb contains the key generation scripts and a bootstrap cell that unpacks paper_source.zip. paper_source.zip contains all Python code, the 8 original notebooks, the 12 figure-source PDFs in code/figures/, the small CSV/JSON files needed to rebuild the figures, and the source files behind the tables in `code/data/tables/`.
+All code is written in Python 3.13.
